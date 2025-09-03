@@ -1,0 +1,5 @@
+lv0: bandit0 bandit0
+lv0 - lv1: bandit1 ZjLjTmM6FvvyRnrb2rfNWOZOTa6ip5If
+lv1 - lv2: bandit2 263JGJPfgU6LtdEvgfWU1XP5yac29mFx    /// cat /foldername/ [ky tu dac biet]\tenfile
+lv2 - lv3: bandit3 MNk8KNH3Usiio41PRUEoDFPqfxLPlSmx
+lv3 - lv4: bandit4 2WmrDFRmJIq3IPxneAaMGhap0pFhF3NJ    /// cat để ý thư mục hiện tại mình đang ở, đang ở thư mục khác phải chuyển về thư mục chứa file hoặc gọi tên thư mục đó ra
